@@ -5,14 +5,11 @@
 
 # 🧪 Rento Yabuki
 
-I am a software developer with a research background in chemistry and a growing interest in computational biology and artificial intelligence (AI).
-My academic journey began with a B.Sc. in Applied Chemistry at University of Osaka, followed by an M.Sc. program at the University of Tokyo, where I spent one year conducting experimental research on catalytic reactions using polyoxometalate-modified metal nanoparticles.
-Afterward, I took a leave of absence to reassess my academic and career direction.
+I am a master's student at the Institute of Science Tokyo, working on integrating physical chemistry and AI toward middle-molecule drug discovery.
+I conduct my research in the Department of AI Systems Medicine (Prof. Hideyuki Shimizu), Graduate School of Medical and Dental Sciences.
 
-I am currently studying computer science at 42Tokyo, a peer-based, project-driven curriculum that is equivalent to a French RNCP Level 7 master’s degree.
-There, I focus on low-level systems programming (C/C++), Linux internals, and modern software architecture through practical, self-directed learning.
-
-I am particularly interested in computational biology, statistical learning, and the application of machine learning techniques to the life sciences.
+I studied applied chemistry at The University of Osaka and The University of Tokyo, and computer science at 42 Tokyo.
+Alongside research, I have built AI systems in industry as an engineer.
 
 
 
@@ -20,11 +17,11 @@ I am particularly interested in computational biology, statistical learning, and
 
 ## 🧠 Research & Technical Interests
 
-- Low-level systems programming (UNIX, shell, POSIX APIs)
-- C/C++ development with a focus on memory and process control
-- Data-driven biological modeling (transcriptomics, omics integration)
-- Machine learning in scientific applications (Python, scikit-learn, PyTorch)
-- AI and systems for intelligent agent interaction
+- Middle-molecule drug discovery, with a focus on cyclic peptides
+- Quantum chemistry and conformational ensembles of macrocycles
+- Foundation models for cyclic peptide–protein affinity prediction
+- Machine learning in the life sciences (Python, PyTorch)
+- Systems programming and software engineering (C/C++, UNIX)
 
 ---
 
@@ -67,40 +64,113 @@ I am particularly interested in computational biology, statistical learning, and
 
 ## 📚 Education
 
-- **M.Sc. in Computer Science**, 42Tokyo  
-  _Peer-to-peer, project-based software engineering curriculum  
-  (equivalent to a French RNCP Level 7 master's degree)_  
-  `2024.4 – Present`
+- **Master's Program**, Institute of Science Tokyo  
+  _Health Sciences and Biomedical Engineering, Graduate School of Medical and Dental Sciences_  
+  _Research: Integrating physical chemistry and AI toward middle-molecule drug discovery_  
+  _Laboratory: [Department of AI Systems Medicine](https://shimizuhideyuki-lab.org/) (Prof. Hideyuki Shimizu)_  
+  `2026.4 – Present`
 
-- **M.Sc. in Applied Chemistry**, University of Tokyo  
-  _Research area: Development of catalytic reactions using polyoxometalate-modified metal nanoparticles_  
-  _Status: On leave of absence after one year of research_  
-  _Laboratory: [Yamaguchi Laboratory](https://park.itc.u-tokyo.ac.jp/yamaguchi/), Department of Applied Chemistry, Graduate School of Engineering_  
-  `2023.4 – Present`
+- **Common Core (Computer Science)**, 42 Tokyo  
+  _Completed; equivalent to Master's level in France_  
+  _Studied UNIX system programming, C/C++, algorithms, web development, and software engineering through peer-based, project-driven learning_  
+  `2024.4 – 2026.3`
 
-- **B.Sc. in Applied Chemistry**, Universtity of Osaka  
-  _Thesis: Development of free-standing carbon nanotube membranes with immobilized gold nanoparticles_  
-  _Laboratory: [Sakurai Laboratory](https://www-chem.eng.osaka-u.ac.jp/~sakurai-lab/), Department of Applied Chemistry, Graduate School of Engineering_  
+- **Master's Program (withdrew)**, The University of Tokyo  
+  _Department of Applied Chemistry, Graduate School of Engineering_  
+  _Research: Development of a photocatalytic reaction using polyoxometalate-supported metal nanoparticles_  
+  _Laboratory: [Yamaguchi Laboratory](https://park.itc.u-tokyo.ac.jp/yamaguchi/) (Prof. Kazuya Yamaguchi)_  
+  `2023.4 – 2026.3`
+
+- **Bachelor's Degree in Applied Chemistry**, The University of Osaka  
+  _Faculty of Engineering_  
+  _Thesis: Electrochemical oxidation using gold nanoparticle-modified SG101 (carbon nanotube, CNT)_  
+  _Laboratory: [Sakurai Laboratory](https://www-chem.eng.osaka-u.ac.jp/~sakurai-lab/) (Prof. Hidehiro Sakurai)_  
   `2019.4 – 2023.3`
+
+---
+
+## 🎤 Presentations
+
+- **R. Yabuki**, A. Abe, T. Suzuoka, H. Shimizu  
+  "Property Optimization of Middle-Molecule Macrocycles Based on Conformations and Electronic States toward Controlling Intracellular Protein Interactions"  
+  _The 49th Annual Meeting of the Molecular Biology Society of Japan (BMB2026)_  
+  `2026.12` (to be presented)
+
+- **R. Yabuki**, A. Abe, T. Suzuoka, H. Shimizu  
+  "Quantum-Chemically Supervised Pre-training for Cyclic Peptide–Protein Affinity Prediction"  
+  _CBI Annual Meeting 2026_  
+  `2026.10` (to be presented)
+
+- **R. Yabuki**, A. Abe, T. Suzuoka, H. Shimizu  
+  "Quantum-Chemical and Conformation-Aware Foundation Models for Middle-Molecule Drug Discovery"  
+  _Informatics in Biology, Medicine and Pharmacology 2026 (IIBMP2026)_  
+  `2026.8`
+
+- H. Nakamura, **R. Yabuki**, Y. Uetake, T. Shimizu, K. Kokubo, H. Sakurai  
+  "Aerobic Oxidation of Alcohols Using Gold Nanoparticle/SG101 Electrocatalysts"  
+  _The 134th CATSJ Meeting_  
+  `2024.9`
+
+- Y. Uetake, H. Nakamura, **R. Yabuki**, T. Shimizu, K. Kokubo, H. Sakurai  
+  "Preparation of Gold Nanoparticle Electrocatalysts Supported on Single-Walled CNTs and Their Application to Aerobic Oxidation of Alcohols"  
+  _The 104th CSJ Annual Meeting_  
+  `2024.3`
+
+- H. Nakamura, **R. Yabuki**, Y. Uetake, T. Shimizu, K. Kokubo, H. Sakurai  
+  "Development of Free-Standing Gold Nanoparticle-Modified Electrocatalysts Using Single-Walled CNTs and Their Application to Electrochemical Oxidation"  
+  _The 13th CSJ Chemistry Festa 2023_  
+  `2023.10`
+
+---
+
+## 💼 Experience
+
+- **AI Engineer & Sales**, JINGS Inc.  
+  `2025.11 – 2026.4`
+
+- **Intern**, POLA ORBIS HOLDINGS INC.  
+  _Building a RAG system for internal document search_  
+  `2025.9 – 2025.11`
+
+- **AI Engineer & Sales**, Nozomi AI Inc.  
+  `2024.11 – 2025.10`
+
+- **Engineer & Research Intern**, Matsuo Institute Inc.  
+  `2024.6 – 2024.10`
+
+- **Sales & Engineer Intern**, Airion Inc.  
+  `2024.4 – 2024.11`
+
+- **Social Media Management & Data Analysis Intern**, SAKIYOMI Inc.  
+  `2020.11 – 2021.9`
+
+- **Barista (part-time)**, Starbucks Coffee Japan  
+  `2019.12 – 2021.3`
 
 ---
 
 ## 🔍 Current Focus Areas
 
-- 🌐 Building a lightweight HTTP web server in C++
-- 🧠 Exploring C++ design patterns and STL internals
-- 🧬 Applying machine learning to biological data modeling
+- ⚛️ Quantum-chemically supervised pre-training for cyclic peptide–protein affinity prediction
+- 🧬 Foundation models that integrate quantum-chemical features and conformational ensembles for middle-molecule drug discovery
+- 💊 Property optimization of middle-molecule macrocycles based on their conformations and electronic states
 
 ---
 
 ## 📫 Contact
 
 - [LinkedIn](https://www.linkedin.com/in/%E6%BE%AA%E6%96%97-%E7%9F%A2%E5%90%B9-773892270/)
+- [researchmap](https://researchmap.jp/rento-yabuki)
+- [Lab profile (Shimizu Lab)](https://shimizuhideyuki-lab.org/r_yabuki/)
 - [Website / CV](https://rentoyabuki06.github.io/cv/)
 
 
 
-# 💻 Personal Projects
+# 💻 Personal Projects（Temporary Private）
+
+> All personal project repositories on my account are temporarily private, so their GitHub links are not accessible at the moment.
+> The AtCoder profile link is public.
+
 ## 🚀 Focused Projects
 
 | プロジェクト名 | 説明 | 技術スタック | Progress | リンク |
@@ -122,7 +192,10 @@ I am particularly interested in computational biology, statistical learning, and
 <!-- | 🧬 Biology Quiz App | 生物学の学習をサポートするクイズアプリケーション | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) | 🛠️ | [GitHub](https://github.com/RentoYabuki06/biology_quiz_app) [Demo](https://biology-quiz-app.vercel.app) | -->
 
 
-# 🏫 42Tokyo Projects
+# 🏫 42Tokyo Projects（Temporary Private）
+
+> All 42Tokyo repositories on my account are temporarily private, so their links are not accessible at the moment.
+> The cub3D link points to a teammate's public repository.
 
 ## 42tokyo - C Projects
 
@@ -139,7 +212,7 @@ I am particularly interested in computational biology, statistical learning, and
 | 🌍 cub3D | Raycastingによる3Dゲームの実装 | ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![Graphics](https://img.shields.io/badge/Graphics-000000?style=flat&logo=openGL&logoColor=white) | ✅ | [GitHub](https://github.com/karen-kac/cub3D) |
 | 📶 Philosophers | マルチスレッドと排他制御の演習 | ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![Threads](https://img.shields.io/badge/Pthreads-555555?style=flat) | ✅ | [Github](https://github.com/RentoYabuki06/philosopher_problem) |
 
-## 🧠 42tokyo - C++ Projects（Temporary Private）
+## 🧠 42tokyo - C++ Projects
 
 | プロジェクト名 | 内容 | 技術スタック | Progress | GitHubリンク |
 |-----------|------|-----------------------------|----------|--------------|
@@ -162,7 +235,7 @@ I am particularly interested in computational biology, statistical learning, and
 | 🌐 netpractice | 仮想ネットワーク上でのIP・ルーティング演習 | ![Network](https://img.shields.io/badge/Networking-007ACC?style=flat&logo=gnunet&logoColor=white) | ✅ | No repo |
 | 🧬 Inception | Dockerによる複数サービス構成の実践 | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white) | ✅ | [Github](https://github.com/RentoYabuki06/Inception) |
 | 🌐 Webserv | NginxライクなHTTPサーバをC++などで構築 | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![HTTP](https://img.shields.io/badge/HTTP-121011?style=flat&logo=httpie&logoColor=white) ![CGI](https://img.shields.io/badge/CGI-000000?style=flat) | ✅ | [Github](https://github.com/RentoYabuki06/webserve) |
-| 🔐 ft_transcendence | フルスタックWebアプリ開発 (卒業制作) | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![TypeORM](https://img.shields.io/badge/TypeORM-6364FF?style=flat) ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat) | 🛠️ | [Github](https://github.com/RentoYabuki06/ft_transcendence) |
+| 🔐 ft_transcendence | フルスタックWebアプリ開発 (卒業制作) | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![TypeORM](https://img.shields.io/badge/TypeORM-6364FF?style=flat) ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat) | ✅ | [Github](https://github.com/RentoYabuki06/ft_transcendence) |
 
 
 ## 💡 42tokyo - Rush Projects
