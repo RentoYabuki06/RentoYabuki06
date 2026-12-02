@@ -15,30 +15,17 @@ I am a master's student at the Institute of Science Tokyo, working on integratin
 [![Rento's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=RentoYabuki06&theme=react-dark)](https://github.com/RentoYabuki06/github-readme-activity-graph)
 
 
-# 💻 Personal Projects（Temporary Private）
-
-> All personal project repositories on my account are temporarily private, so their GitHub links are not accessible at the moment.
-> The AtCoder profile link is public.
+# 💻 Personal Projects
 
 ## 🚀 Focused Projects
 
 | プロジェクト名 | 説明 | 技術スタック | Progress | リンク |
 |----------------|------|-----------------------------|----------|--------|
-| 📋 LINE Habit Tracker | 習慣化をサポートするLINE Bot | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![LINE](https://img.shields.io/badge/LINE-00C300?style=flat&logo=line&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) | ✅ | [GitHub](https://github.com/RentoYabuki06/linebot_habit_tracker) |
-| 📐 Drawing Check App | LLMによる図面検査システム | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ✅ | [GitHub](https://github.com/RentoYabuki06/drawing_check_app) |
-| 📚 Wikipedia RAG | WikipediaをベースにしたRAG検索システム | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black) ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat&logo=gradio&logoColor=white) | ✅ | [GitHub](https://github.com/RentoYabuki06/wikipedia_rag) |
-
-## 📁 Other Projects
-
-
-| プロジェクト名 | 説明 | 技術スタック | Progress | リンク |
-|----------------|------|-----------------------------|----------|--------|
-| 🧮 AtCoder  | Competitive programming using C++ on AtCoder. Highest : **898 (Green)** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![AtCoder](https://img.shields.io/badge/AtCoder-1f8acb?style=flat&logo=data&logoColor=white) | ✅ | [Github](https://github.com/RentoYabuki06/atcoder)  [AtCoder](https://atcoder.jp/users/yabukin) |
-| 🧬 Bio Python Practice | バイオインフォマティクスの基礎を学ぶPython実践演習 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white) | ✅ | [GitHub](https://github.com/RentoYabuki06/bio-python-practice) |
-| 🔍 Note Scraping | 記事管理工数短縮のためのnoteスクレイピング | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Web Scraping](https://img.shields.io/badge/Web_Scraping-47A248?style=flat) | ✅ | [GitHub](https://github.com/RentoYabuki06/note-scraping) |
-| 🗺️ Pickup Route Optimization | 送迎ルートを自動で決定&Google Maps表示まで | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat&logo=google-maps&logoColor=white) ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-0F9D58?style=flat&logo=google&logoColor=white) | ✅ | [Github](https://github.com/RentoYabuki06/pickup_route_optimization) |
-| 🤖 Discord Bot | Discordで動作するリマインダーBot | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![Discord](https://img.shields.io/badge/Discord.js-5865F2?style=flat&logo=discord&logoColor=white) | ✅ | [GitHub](https://github.com/RentoYabuki06/discord_reminder_bot) |
-<!-- | 🧬 Biology Quiz App | 生物学の学習をサポートするクイズアプリケーション | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) | 🛠️ | [GitHub](https://github.com/RentoYabuki06/biology_quiz_app) [Demo](https://biology-quiz-app.vercel.app) | -->
+| 💰 Automatic Kakeibo App | カード・銀行の通知メールを自動で取り込む家計簿アプリ（レシート読み取り・サブスク管理つき） | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-0F9D58?style=flat&logo=google&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white) | ✅ | [GitHub](https://github.com/RentoYabuki06/automatic-kakeibo-app) |
+| 🏋️ anytimer | 友人と競える筋トレ記録アプリ（PWA・オフライン対応） | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white) | ✅ | [GitHub](https://github.com/RentoYabuki06/anytimer) |
+| 📄 Mac PDF Transformer | Finder の右クリックで PDF を圧縮・画像化・ページ削除する macOS 用ツール | ![Shell](https://img.shields.io/badge/Shell-89e051?style=flat&logo=gnu-bash&logoColor=black) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white) ![Ghostscript](https://img.shields.io/badge/Ghostscript-555555?style=flat) ![qpdf](https://img.shields.io/badge/qpdf-555555?style=flat) | ✅ | [GitHub](https://github.com/RentoYabuki06/mac-pdf-transformer) |
+| 🛁 English Shadowing App | 入浴中にハンズフリーで英語のシャドーイング練習と AI 音声採点ができるアプリ（PWA） | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white) | 🛠️ | Private |
+| 🧮 AtCoder | Competitive programming using C++ on AtCoder. Highest : **898 (Green)** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![AtCoder](https://img.shields.io/badge/AtCoder-1f8acb?style=flat&logo=data&logoColor=white) | ✅ | [AtCoder](https://atcoder.jp/users/yabukin) |
 
 
 # 🏫 42Tokyo Projects（Temporary Private）
