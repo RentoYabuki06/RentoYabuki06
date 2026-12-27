@@ -56,6 +56,20 @@ I am a master's student at the Institute of Science Tokyo, working on integratin
     <td>Private</td>
   </tr>
   <tr>
+    <td>🖥️ DeskNames</td>
+    <td>macOS の仮想デスクトップに名前と色を付けるメニューバーアプリ</td>
+    <td><img src="https://img.shields.io/badge/Swift-F05138?style=flat&amp;logo=swift&amp;logoColor=white" alt="Swift"> <img src="https://img.shields.io/badge/macOS-000000?style=flat&amp;logo=apple&amp;logoColor=white" alt="macOS"></td>
+    <td>✅</td>
+    <td><a href="https://github.com/RentoYabuki06/DeskNames">GitHub</a></td>
+  </tr>
+  <tr>
+    <td>📝 latex-editor</td>
+    <td>Claude Code などの AI と対話しながら LaTeX を書くためのエディタ（ローカルで動作）</td>
+    <td><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&amp;logo=latex&amp;logoColor=white" alt="LaTeX"></td>
+    <td>🛠️</td>
+    <td><a href="https://github.com/RentoYabuki06/latex-editor">GitHub</a></td>
+  </tr>
+  <tr>
     <td>🧮 AtCoder</td>
     <td>Competitive programming using C++ on AtCoder. Highest : <strong>898 (Green)</strong></td>
     <td><img src="https://img.shields.io/badge/C++-00599C?style=flat&amp;logo=c%2B%2B&amp;logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/AtCoder-1f8acb?style=flat&amp;logo=data&amp;logoColor=white" alt="AtCoder"></td>
