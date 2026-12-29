@@ -45,7 +45,7 @@ I am a master's student at the Institute of Science Tokyo, working on integratin
     <td>🍶 sake-recorder</td>
     <td>ラベルを撮ると AI が銘柄を読み取るお酒の記録アプリ（PWA・カレンダー／マップ表示・週次レコメンド）</td>
     <td><img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API"></td>
-    <td>🛠️</td>
+    <td>✅</td>
     <td><a href="https://github.com/RentoYabuki06/sake-recorder">GitHub</a></td>
   </tr>
   <tr>
