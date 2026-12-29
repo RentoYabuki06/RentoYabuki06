@@ -19,78 +19,113 @@ I am a master's student at the Institute of Science Tokyo, working on integratin
 
 ## 🚀 Focused Projects
 
-<table>
-  <tr>
-    <th width="156">プロジェクト名</th>
-    <th width="242">説明</th>
-    <th width="242">技術スタック</th>
-    <th width="96">Progress</th>
-    <th width="100">リンク</th>
-  </tr>
-  <tr>
-    <td>💰 Automatic Kakeibo App</td>
-    <td>カード・銀行の通知メールを自動で取り込む家計簿アプリ（レシート読み取り・サブスク管理つき）</td>
-    <td><img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Google_Apps_Script-0F9D58?style=flat&amp;logo=google&amp;logoColor=white" alt="Google Apps Script"> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API"></td>
-    <td>✅</td>
-    <td><a href="https://github.com/RentoYabuki06/automatic-kakeibo-app">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>🌿 flow-memo</td>
-    <td>テーマを決めずに書き始め、過去の文章に出会い直せる日本語メモアプリ（PWA・オフライン対応・端末間同期）</td>
-    <td><img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"></td>
-    <td>✅</td>
-    <td><a href="https://github.com/RentoYabuki06/flow-memo">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>🍶 sake-recorder</td>
-    <td>ラベルを撮ると AI が銘柄を読み取るお酒の記録アプリ（PWA・カレンダー／マップ表示・週次レコメンド）</td>
-    <td><img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API"></td>
-    <td>✅</td>
-    <td><a href="https://github.com/RentoYabuki06/sake-recorder">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>🏋️ anytimer</td>
-    <td>友人と競える筋トレ記録アプリ（PWA・オフライン対応）</td>
-    <td><img src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare"></td>
-    <td>✅</td>
-    <td><a href="https://github.com/RentoYabuki06/anytimer">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>📄 Mac PDF Transformer</td>
-    <td>Finder の右クリックで PDF を圧縮・画像化・ページ削除する macOS 用ツール</td>
-    <td><img src="https://img.shields.io/badge/Shell-89e051?style=flat&amp;logo=gnu-bash&amp;logoColor=black" alt="Shell"> <img src="https://img.shields.io/badge/macOS-000000?style=flat&amp;logo=apple&amp;logoColor=white" alt="macOS"> <img src="https://img.shields.io/badge/Ghostscript-555555?style=flat" alt="Ghostscript"> <img src="https://img.shields.io/badge/qpdf-555555?style=flat" alt="qpdf"></td>
-    <td>✅</td>
-    <td><a href="https://github.com/RentoYabuki06/mac-pdf-transformer">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>🛁 English Shadowing App</td>
-    <td>入浴中にハンズフリーで英語のシャドーイング練習と AI 音声採点ができるアプリ（PWA）</td>
-    <td><img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API"></td>
-    <td>🛠️</td>
-    <td>Private</td>
-  </tr>
-  <tr>
-    <td>🖥️ DeskNames</td>
-    <td>macOS の仮想デスクトップに名前と色を付けるメニューバーアプリ</td>
-    <td><img src="https://img.shields.io/badge/Swift-F05138?style=flat&amp;logo=swift&amp;logoColor=white" alt="Swift"> <img src="https://img.shields.io/badge/macOS-000000?style=flat&amp;logo=apple&amp;logoColor=white" alt="macOS"></td>
-    <td>✅</td>
-    <td><a href="https://github.com/RentoYabuki06/DeskNames">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>📝 latex-editor</td>
-    <td>Claude Code などの AI と対話しながら LaTeX を書くためのエディタ（ローカルで動作）</td>
-    <td><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&amp;logo=latex&amp;logoColor=white" alt="LaTeX"></td>
-    <td>🛠️</td>
-    <td><a href="https://github.com/RentoYabuki06/latex-editor">GitHub</a></td>
-  </tr>
-  <tr>
-    <td>🧮 AtCoder</td>
-    <td>Competitive programming using C++ on AtCoder. Highest : <strong>898 (Green)</strong></td>
-    <td><img src="https://img.shields.io/badge/C++-00599C?style=flat&amp;logo=c%2B%2B&amp;logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/AtCoder-1f8acb?style=flat&amp;logo=data&amp;logoColor=white" alt="AtCoder"></td>
-    <td>✅</td>
-    <td><a href="https://atcoder.jp/users/yabukin">AtCoder</a></td>
-  </tr>
-</table>
+### 💰 Automatic Kakeibo App
+
+<a href="https://github.com/RentoYabuki06/automatic-kakeibo-app"><img src="assets/kakeibo.png" alt="家計簿アプリの画面。支出の入力、カレンダーと円グラフの月次分析、月ごとの推移" width="860"></a>
+
+カードや銀行から届く通知メールを読み取り、支出を自動で記録する家計簿アプリです。レシートを撮るだけでも入力でき、カテゴリ分け、月ごとの分析、サブスクの管理までまとめてできます。
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Google_Apps_Script-0F9D58?style=flat&amp;logo=google&amp;logoColor=white" alt="Google Apps Script"> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API">
+
+✅ 公開中 ・ [GitHub で見る →](https://github.com/RentoYabuki06/automatic-kakeibo-app)
+
+<br>
+
+### 🌿 flow-memo
+
+<a href="https://github.com/RentoYabuki06/flow-memo"><img src="assets/flowmemo.png" alt="flow-memo の Mac とスマートフォンの画面。書いた量のヒートマップとメモの一覧" width="860"></a>
+
+タイトルも分類も決めずに書き始められる、日本語のためのメモアプリです。書いた量はヒートマップに積み重なり、「今日の振り返り」で過去の文章に出会い直せます。オフラインでも使え、Mac とスマートフォンで同期します。
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase">
+
+✅ 公開中 ・ [GitHub で見る →](https://github.com/RentoYabuki06/flow-memo)
+
+<br>
+
+### 🍶 sake-recorder
+
+<a href="https://github.com/RentoYabuki06/sake-recorder"><img src="assets/sake.png" alt="ききちょこの画面。産地のマップ、ラベルの読み取り中、写真が並ぶカード一覧" width="860"></a>
+
+お酒のラベルを撮ると、AI が銘柄や産地を読み取って記録するアプリです。星とコメントを付けて残し、カード・カレンダー・マップで振り返れます。好みに合わせた次の一本も提案します。
+
+<sub>画面の銘柄はサンプルです。地図 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></sub>
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API">
+
+✅ 公開中 ・ [GitHub で見る →](https://github.com/RentoYabuki06/sake-recorder)
+
+<br>
+
+### 🏋️ anytimer
+
+<a href="https://github.com/RentoYabuki06/anytimer"><img src="assets/anytimer.png" alt="anytimer の画面。ワンタップで足せるセットの記録、鍛えた部位が赤く染まる人体模型、友人とのランキング" width="860"></a>
+
+友人と競いながら続ける筋トレ記録アプリです。前回と同じセットはワンタップで追加でき、鍛えた部位は回せる人体模型が赤く染まって分かります。伸び率や継続をグループのランキングで比べられ、圏外でも使えます。
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare">
+
+✅ 公開中 ・ [GitHub で見る →](https://github.com/RentoYabuki06/anytimer)
+
+<br>
+
+### 📄 Mac PDF Transformer
+
+<a href="https://github.com/RentoYabuki06/mac-pdf-transformer"><img src="assets/macpdf.png" alt="Finder の右クリックメニューから PDF を圧縮する画面。16.6 MB が 417 KB になる例" width="860"></a>
+
+Finder で PDF を右クリックするだけで、圧縮・画像化・ページの削除や抽出ができる macOS 用ツールです。アプリを開く必要がなく、元のファイルは変えずに結果を別名で保存します。
+
+<img src="https://img.shields.io/badge/Shell-89e051?style=flat&amp;logo=gnu-bash&amp;logoColor=black" alt="Shell"> <img src="https://img.shields.io/badge/macOS-000000?style=flat&amp;logo=apple&amp;logoColor=white" alt="macOS"> <img src="https://img.shields.io/badge/Ghostscript-555555?style=flat" alt="Ghostscript"> <img src="https://img.shields.io/badge/qpdf-555555?style=flat" alt="qpdf">
+
+✅ 公開中 ・ [GitHub で見る →](https://github.com/RentoYabuki06/mac-pdf-transformer)
+
+<br>
+
+### 🛁 English Shadowing App
+
+<img src="assets/shadowing.png" alt="湯船に浮かぶヘッドホン姿のアヒルと音声の波形のイラスト" width="860">
+
+お風呂に入りながら、手を使わずに英語のシャドーイングを練習できるアプリです。話した音声は AI が採点します。現在開発中で、リポジトリは非公開です。
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API">
+
+🛠️ 開発中 ・ リポジトリは非公開
+
+<br>
+
+### 🖥️ DeskNames
+
+<a href="https://github.com/RentoYabuki06/DeskNames"><img src="assets/desknames.png" alt="DeskNames の画面。名前と色の付いたデスクトップの一覧と、Mission Control での表示" width="860"></a>
+
+macOS の仮想デスクトップに名前と色を付けるメニューバーアプリです。一覧から選ぶだけで目的のデスクトップに移動でき、Mission Control で並べ替えても名前と色が付いてきます。
+
+<img src="https://img.shields.io/badge/Swift-F05138?style=flat&amp;logo=swift&amp;logoColor=white" alt="Swift"> <img src="https://img.shields.io/badge/macOS-000000?style=flat&amp;logo=apple&amp;logoColor=white" alt="macOS">
+
+✅ 公開中 ・ [GitHub で見る →](https://github.com/RentoYabuki06/DeskNames)
+
+<br>
+
+### 📝 latex-editor
+
+<a href="https://github.com/RentoYabuki06/latex-editor"><img src="assets/latex.png" alt="latex-editor の画面。原稿、PDF プレビュー、AI の欄と、変更前後の差分" width="860"></a>
+
+Claude Code などの AI と対話しながら論文を書く、手元の Mac で動く LaTeX エディタです。原稿・PDF・AI を 1 つの画面に並べ、AI が書き換えた箇所は差分を見てから採用できます。
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&amp;logo=latex&amp;logoColor=white" alt="LaTeX">
+
+🛠️ 開発中 ・ [GitHub で見る →](https://github.com/RentoYabuki06/latex-editor)
+
+<br>
+
+### 🧮 AtCoder
+
+<a href="https://atcoder.jp/users/yabukin"><img src="assets/atcoder.png" alt="AtCoder の最高レート 898、緑" width="860"></a>
+
+C++ で競技プログラミングに取り組み、アルゴリズムとデータ構造を鍛えています。最高レートは **898（緑）** です。
+
+<img src="https://img.shields.io/badge/C++-00599C?style=flat&amp;logo=c%2B%2B&amp;logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/AtCoder-1f8acb?style=flat&amp;logo=data&amp;logoColor=white" alt="AtCoder">
+
+[AtCoder で見る →](https://atcoder.jp/users/yabukin)
 
 
 # 🏫 42Tokyo Projects（Temporary Private）
