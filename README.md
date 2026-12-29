@@ -35,6 +35,13 @@ I am a master's student at the Institute of Science Tokyo, working on integratin
     <td><a href="https://github.com/RentoYabuki06/automatic-kakeibo-app">GitHub</a></td>
   </tr>
   <tr>
+    <td>🌿 flow-memo</td>
+    <td>テーマを決めずに書き始め、過去の文章に出会い直せる日本語メモアプリ（PWA・オフライン対応・端末間同期）</td>
+    <td><img src="https://img.shields.io/badge/Next.js-000000?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"></td>
+    <td>✅</td>
+    <td><a href="https://github.com/RentoYabuki06/flow-memo">GitHub</a></td>
+  </tr>
+  <tr>
     <td>🏋️ anytimer</td>
     <td>友人と競える筋トレ記録アプリ（PWA・オフライン対応）</td>
     <td><img src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logo=vite&amp;logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&amp;logo=supabase&amp;logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare"></td>
